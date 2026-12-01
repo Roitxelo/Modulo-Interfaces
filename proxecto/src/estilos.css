@@ -1,225 +1,49 @@
-* {
-  box-sizing: border-box;
-}
-
 body {
-  margin: 0;
   font-family: Arial, sans-serif;
-  color: #221b29;
-  background: #f0e5f2;
+  background-color: #f0e5f2;
+  color: #241d29;
 }
 
-button,
-input {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-}
-
-button:focus-visible,
-input:focus-visible {
-  outline: 3px solid #6b3ca0;
-  outline-offset: 3px;
-}
-
-.app {
-  max-width: 920px;
-  min-height: 100vh;
-  margin: auto;
-  padding: 24px 36px 0;
-}
-
-.app-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 20px 36px;
-  border-radius: 60px;
-  background: #f8f2fa;
-}
-
-.app-bar strong {
-  font-size: clamp(24px, 5vw, 48px);
+.navbar-brand {
   color: #8d78ba;
-  -webkit-text-stroke: 1px #221b29;
+  font-size: 2rem;
+  font-weight: bold;
 }
 
-.app-bar button {
-  border: 0;
-  background: transparent;
-  font-size: 32px;
-}
-
-.buscador {
-  margin: 28px 0 42px;
-}
-
-.buscador label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 14px;
-}
-
-.buscador input {
-  width: 100%;
-  padding: 18px 28px;
-  border: 0;
-  border-radius: 40px;
-  background: white;
-  font-size: 24px;
-}
-
-.lista-proxectos {
-  display: grid;
-  gap: 8px;
-  margin-bottom: 20px;
-}
-
-.lista-proxectos button {
-  padding: 12px;
-  border: 1px solid #ba9dc1;
-  border-radius: 12px;
-  background: white;
-  text-align: left;
-}
-
-.proxecto h1 {
-  margin: 0;
-  padding: 18px;
-  background: #e8c1ed;
+h1 {
+  background-color: #e8c1ed;
+  font-size: 2rem;
+  padding: 16px;
   text-align: center;
-  font-size: clamp(24px, 5vw, 46px);
 }
 
-.lista-tarefas {
-  padding: 8px 10px 40px;
-  border-radius: 18px;
-  background: #ebd8ef;
+.card-header {
+  background-color: #e8c1ed;
+  font-size: 1.2rem;
 }
 
-.filtros {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 16px 0 34px;
+.card-body {
+  background-color: #f8f2fa;
 }
 
-.filtros button {
-  padding: 12px 20px;
-  border: 1px solid #baa9c2;
-  border-radius: 16px;
-  background: transparent;
+.list-group-item {
+  font-size: 1.1rem;
 }
 
-.filtros button[aria-pressed="true"] {
-  background: white;
+#sinHacer .card-header { color: #e83451; }
+#enProceso .card-header { color: #777011; }
+#completada .card-header { color: #35a858; }
+
+.btn-primary {
+  background-color: #8d78ba;
+  border-color: #8d78ba;
+}
+
+.btn-outline-primary,
+.nav-link {
+  color: #6b3ca0;
+}
+
+.btn-outline-primary {
   border-color: #6b3ca0;
-}
-
-.seccion-estado {
-  margin-bottom: 18px;
-}
-
-.cabecera-estado,
-.mensaxe-baleira,
-.tarefa {
-  width: 100%;
-  padding: 22px;
-  border: 1px solid #c7a8ce;
-  border-radius: 60px;
-  background: #f4e5f5;
-}
-
-.cabecera-estado {
-  display: grid;
-  grid-template-columns: 50px 1fr 40px 50px;
-  align-items: center;
-  text-align: center;
-  font-size: 26px;
-}
-
-.mensaxe-baleira {
-  margin: 4px 0 0;
-  text-align: center;
-  color: #a53652;
-}
-
-.tarefa {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-top: 4px;
-}
-
-.tarefa-texto {
-  flex: 1;
-  font-size: 22px;
-}
-
-.mover,
-.botons-estado {
-  display: flex;
-  gap: 8px;
-}
-
-.mover button {
-  border: 0;
-  background: transparent;
-  font-size: 24px;
-}
-
-.botons-estado button {
-  width: 42px;
-  height: 42px;
-  border: 0;
-  border-radius: 50%;
-}
-
-.estado-completada { background: #48bd6b; }
-.estado-enProceso { background: #ffca22; }
-.estado-sinHacer { background: #ff4058; }
-
-.botons-estado button[aria-pressed="true"] {
-  outline: 3px solid #221b29;
-  outline-offset: 2px;
-}
-
-.footer {
-  margin: 24px -36px 0;
-  padding: 18px;
-  background: #f8f2fa;
-}
-
-.footer nav {
-  display: flex;
-  justify-content: space-around;
-}
-
-@media (max-width: 600px) {
-  .app {
-    padding: 16px 12px 0;
-  }
-
-  .cabecera-estado {
-    grid-template-columns: 30px 1fr 30px 30px;
-    padding: 16px 10px;
-    font-size: 18px;
-  }
-
-  .tarefa {
-    flex-wrap: wrap;
-    border-radius: 24px;
-  }
-
-  .tarefa-texto {
-    flex-basis: 100%;
-  }
-
-  .footer {
-    margin-right: -12px;
-    margin-left: -12px;
-  }
 }
