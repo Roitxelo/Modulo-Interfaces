@@ -1,13 +1,15 @@
 import { useState } from 'react';
-import { productos } from './productos';
+import { products } from './Productos';
 import BarraBusca from './BarraBusca';
 import ListaProductos from './ListaProductos';
 
 export default function App() {
   const [textoBusca, setTextoBusca] = useState('');
+  console.log(products.lenght)
+  const produtosFiltrados = products.filter((produto) => produto.toLowerCase().includes(textoBusca.toLowerCase()) 
+  | produto.details.specifications.color.toLowerCase().includes()
+  | produto.details.specifications.connection.toLowerCase().includes);
 
-  const produtosFiltrados = productos.filter((produto) => produto.toLowerCase().includes(textoBusca.toLowerCase()));
-  
   return (
     <div>
       <h1>Buscador de produtos</h1>

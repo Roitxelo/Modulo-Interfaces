@@ -29,7 +29,7 @@ export default function Xogo(){
             }else{
                 return(
                     <li key={index}>
-                        <button onClick={() => saltarA(index)}>{index == 0 ? "Ir al inicio del juego" : "Ir al movimiento #"+ index}</button>
+                        <button onClick={() => saltarA(index)}>{index == 0 ? "Ir al inicio del juego" : "Ir al movimiento #"+ index}</button>   
                     </li>
                 )
             }

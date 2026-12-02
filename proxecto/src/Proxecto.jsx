@@ -21,11 +21,15 @@ export default function Proxecto({ filtro }) {
   const [tareas, setTareas] = useState(tareasIniciales);
   const [texto, setTexto] = useState("");
 
-  function anadirTarea(evento) {
-    evento.preventDefault();
-    if (texto.trim() === "") return;
+  function anadirTarea() {
 
-    setTareas([...tareas, { id: Date.now(), texto: texto.trim(), estado: "sinHacer" }]);
+    const nuevaTarea = {
+      id: Date.now(),
+      texto: texto.trim(),
+      estado: "sinHacer"
+    };
+
+    setTareas([...tareas, nuevaTarea]);
     setTexto("");
   }
 
@@ -43,19 +47,14 @@ export default function Proxecto({ filtro }) {
     <main className="container my-4" id="inicio">
       <h1 className="mb-4">ARREGLOS DEL MERCEDES</h1>
 
-      <form className="mb-4" onSubmit={anadirTarea}>
+      <div className="mb-4">
         <label className="form-label w-100">
           Nueva tarea
-          <input
-            className="form-control"
-            value={texto}
-            onChange={(evento) => setTexto(evento.target.value)}
-          />
+        <input className="form-control" value={texto} onChange={(e) => setTexto(evento.target.value)}/>
         </label>
-        <div>
-          <button className="btn btn-primary">Añadir</button>
-        </div>
-      </form>
+
+        <button type="button" className="btn btn-primary" onClick={anadirTarea}>Añadir</button>
+      </div>
 
       <ListaTareas tareas={tareas} filtro={filtro} onCambiar={cambiarEstado} onEliminar={eliminarTarea} />
     </main>
