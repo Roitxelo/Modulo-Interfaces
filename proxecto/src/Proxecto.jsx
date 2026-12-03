@@ -44,6 +44,7 @@ export default function Proxecto({ filtro }) {
   }
 
   return (
+<<<<<<< HEAD
     <main className="container my-4" id="inicio">
       <h1 className="mb-4">ARREGLOS DEL MERCEDES</h1>
 
@@ -56,7 +57,9 @@ export default function Proxecto({ filtro }) {
         <button type="button" className="btn btn-primary" onClick={anadirTarea}>Añadir</button>
       </div>
 
+=======
+    
+>>>>>>> 8788b8c (proxecto actualizado. faltan Proxecto.jsx e SeccionEstado.)
       <ListaTareas tareas={tareas} filtro={filtro} onCambiar={cambiarEstado} onEliminar={eliminarTarea} />
-    </main>
   );
 }
